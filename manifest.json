@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Site Blocker",
+  "version": "1.4.0",
+  "description": "Block sites that distract you.",
+  "permissions": [
+    "storage",
+    "webRequest",
+    "webRequestBlocking"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "site-blocker@local",
+      "strict_min_version": "109.0"
+    }
+  }
+}

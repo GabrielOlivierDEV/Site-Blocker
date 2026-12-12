@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Blocker</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      width: 300px;
+      margin: 0;
+      padding: 16px;
+      background: #1e1e1e;
+      color: #fff;
+      font: 14px Roboto, Arial, sans-serif;
+    }
+    h2 { margin: 0 0 12px; font-size: 18px; }
+    .controls { display: flex; gap: 8px; }
+    input {
+      min-width: 0;
+      flex: 1;
+      padding: 9px;
+      border: 1px solid #555;
+      border-radius: 4px;
+      background: #2b2b2b;
+      color: #fff;
+    }
+    button {
+      padding: 8px 11px;
+      border: 0;
+      border-radius: 4px;
+      background: #d33;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover { background: #b22; }
+    ul { margin: 12px 0 0; padding: 0; list-style: none; }
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 0;
+      border-bottom: 1px solid #3b3b3b;
+      overflow-wrap: anywhere;
+    }
+    li .remove { flex: 0 0 auto; padding: 4px 9px; }
+    #message { min-height: 16px; margin: 8px 0 0; color: #ff8585; font-size: 12px; }
+    .empty { color: #aaa; }
+  </style>
+</head>
+<body>
+  <h2>Block sites:</h2>
+  <div class="controls">
+    <input type="text" id="siteInput" placeholder="ex: facebook.com" autocomplete="off">
+    <button id="addBtn" type="button">Add</button>
+  </div>
+  <p id="message" role="status" aria-live="polite"></p>
+  <ul id="siteList"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>
